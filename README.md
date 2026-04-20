@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Vishal Godara! 👋
 
-<!--
-**vishalgodara/vishalgodara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# I am a **Computer Science sophomore at UT Dallas** focused on using AI to build systems and work for me.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on PlacementGenie, an AI-powered SaaS platform for resume scoring and mock interviews.
+- 🌱 I’m currently learning Next.js 14, TypeScript, and deepening my knowledge of UNIX systems and high-performance computing.
+- 👯 I’m looking to collaborate on Open-source AI initiatives, specifically projects involving computer vision or LLM integrations in full-stack environments.
+- 🤔 I’m looking for help with Advanced system design patterns and optimizing low-level performance in C++ for embedded systems.
+- 💬 Ask me about: LLM integrations, embedded systems, full-stack architecture, or my journey as a CS student at UTD.
+- 📫 How to reach me: vishalgodara65@gmail.com
+- ⚡ Fun fact: Some of my best logic solutions have come to me mid-run.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+**Languages:** Python, Java, C++, TypeScript, JavaScript  
+**Frameworks/Tools:** Next.js, Node.js, ESP-IDF, UNIX, Git
